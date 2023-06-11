@@ -3,24 +3,24 @@ ATilesetActor используется как любой спрайт, кото�
 ## Protected Properties
 
 - **int32 ZOrder** = 0 
-### (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", meta = (ExposeOnSpawn="true"))
-### Дополнительный ордер отображения
+- (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", meta = (ExposeOnSpawn="true"))
+- Дополнительный ордер отображения
 
 
 ***
 
 
 - **EZOrderName ZOrderGroup** = EZOrderName::Ground
-### (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", , meta = (ExposeOnSpawn="true"))
-### Группа ордера отображения
+- (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", , meta = (ExposeOnSpawn="true"))
+- Группа ордера отображения
 
 
 ***
 
 
 - **bool bRandomRotation** = false
-### (BlueprintReadWrite, EditAnywhere, Category = "Rotation", meta = (ExposeOnSpawn = "true"))
-### Повернуть ли рандомно тайл (обычно нужно для ландшафта, чтобы было разнообразие)
+- (BlueprintReadWrite, EditAnywhere, Category = "Rotation", meta = (ExposeOnSpawn = "true"))
+- Повернуть ли рандомно тайл (обычно нужно для ландшафта, чтобы было разнообразие)
 
 
 ***
