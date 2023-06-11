@@ -19,7 +19,7 @@ ATilesetActor используется как любой спрайт, кото�
 ***
 
 
-- **bool bRandomRotation** = false
+- `bool bRandomRotation` = false
 - (BlueprintReadWrite, EditAnywhere, Category = "Rotation", meta = (ExposeOnSpawn = "true"))
 - Повернуть ли рандомно тайл (обычно нужно для ландшафта, чтобы было разнообразие)
 
