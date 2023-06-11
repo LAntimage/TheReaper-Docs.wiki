@@ -1,6 +1,6 @@
 Welcome to the TheReaper-Docs wiki!
 
-## Classes:
+## Classes
 
 ABaseSprite
 
@@ -11,7 +11,7 @@ ABaseEnemy
 ABaseCharacter
 
 
-## Assets:
+## Assets
 
 Entities List
 
