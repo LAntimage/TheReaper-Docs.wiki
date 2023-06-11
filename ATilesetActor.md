@@ -2,17 +2,18 @@ ATilesetActor используется как любой спрайт, кото�
 
 ## Protected Properties
 
-- **int32 ZOrder** = 0 
-- (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", meta = (ExposeOnSpawn="true"))
-- Дополнительный ордер отображения
+
+- `EZOrderGroup ZOrderGroup` = EZOrderName::Ground
+- (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", , meta = (ExposeOnSpawn="true"))
+- Группа ордера отображения
 
 
 ***
 
 
-- `EZOrderGroup ZOrderGroup` = EZOrderName::Ground
-- (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", , meta = (ExposeOnSpawn="true"))
-- Группа ордера отображения
+- `int32 ZOrder` = 0 
+- (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", meta = (ExposeOnSpawn="true"))
+- Дополнительный ордер отображения
 
 
 ***
