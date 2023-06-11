@@ -2,6 +2,16 @@ ABaseEntity - существо, которое может использоват
 
 ** Protected Properties
 
+- `bool bUseShadowSprite` = true
+- Использовать ли спрайт тени для существа
+
+***
+
+- `bool bUseCharacterBar` = false
+- Использовать ли CharacterBar для существа
+
+***
+
 - `EZOrderGroup ZOrderGroup` = EZOrderGroup::Entity
 - Группа ордера отображения
 
