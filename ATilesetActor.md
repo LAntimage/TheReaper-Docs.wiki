@@ -29,6 +29,7 @@ ATilesetActor используется как любой спрайт, кото�
 ## Protected Methods
 
 - `virtual void OnConstruction(const FTransform& Transform) override`
+- Вызывает методы `ResetYOffset`, `ResetSpriteZOrder`, `ResetRandomRotation`
 
 ## Private Methods
 
