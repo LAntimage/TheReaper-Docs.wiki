@@ -10,7 +10,7 @@ ATilesetActor используется как любой спрайт, кото�
 ***
 
 
-- **EZOrderName ZOrderGroup** = EZOrderName::Ground
+- `EZOrderGroup ZOrderGroup` = EZOrderName::Ground
 - (BlueprintReadOnly, EditAnywhere, Category = "ZOrder", , meta = (ExposeOnSpawn="true"))
 - Группа ордера отображения
 
