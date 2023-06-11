@@ -1,6 +1,6 @@
 ABaseEntity - существо, которое может использовать способности, получать баффы и которому можно наносить урон
 
-** Protected Properties
+## Protected Properties
 
 - `int32 ZOrder` = 0
 - Ордер отображения
