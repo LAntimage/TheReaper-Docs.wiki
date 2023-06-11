@@ -1,1 +1,35 @@
 ABaseEntity - существо, которое может использовать способности, получать баффы и которому можно наносить урон
+
+** Protected Properties
+
+- `EZOrderGroup ZOrderGroup` = EZOrderGroup::Entity
+- Группа ордера отображения
+
+***
+
+- `int32 ZOrder` = 0
+- Ордер отображения
+
+***
+
+- `int32 EntityHealth` = 0
+- Здоровье существа
+
+***
+- `int32 EntityHealthMax` = 0
+- Максимальный запас здоровья существа
+
+***
+
+- `int32 EntityArmor` = 0
+- Броня существа
+
+***
+
+- `int32 EntityDamage` = 0
+- Урон существа
+
+***
+
+- `int32 EntityBonusMoveSpeed` = 0
+- Бонусный мув спид существа
