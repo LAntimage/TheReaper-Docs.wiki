@@ -20,15 +20,27 @@ ATilesetActor используется как любой спрайт, кото�
 
 
 - `bool bRandomRotation` = false
-- (BlueprintReadWrite, EditAnywhere, Category = "Rotation", meta = (ExposeOnSpawn = "true"))
+- (BlueprintReadOnly, EditAnywhere, Category = "Rotation", meta = (ExposeOnSpawn = "true"))
 - Повернуть ли рандомно тайл (обычно нужно для ландшафта, чтобы было разнообразие)
 
 
 ***
 
-
-## Public Methods
-
 ## Protected Methods
 
+- `virtual void OnConstruction(const FTransform& Transform) override`
+
 ## Private Methods
+
+- `void ResetYOffset()`
+- Сброс позиции по Y
+
+***
+
+- `void ResetSpriteZOrder()`
+- Сброс ордера отображения
+
+***
+
+- `void ResetRandomRotation()`
+- Сброс случайного поворота тайла
