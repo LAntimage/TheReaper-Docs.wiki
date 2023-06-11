@@ -2,6 +2,16 @@ ABaseEntity - существо, которое может использоват
 
 ## Protected Properties
 
+- `UPaperSpriteComponent* ShadowSprite`
+- Спрайт тени
+
+***
+
+- `class UWidgetComponent* CharacterBar`
+- Виджет CharacterBar
+
+***
+
 - `int32 ZOrder` = 0
 - Ордер отображения
 
@@ -44,3 +54,8 @@ ABaseEntity - существо, которое может использоват
 
 - `int32 EntityBonusMoveSpeed` = 0
 - Бонусный мув спид существа
+
+***
+
+- `UWeaponContainer* WeaponContainer`
+- Контейнер для оружия
